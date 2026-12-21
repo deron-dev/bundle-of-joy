@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.223156
+pkgver=2026.12.21.223836
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -29,6 +29,7 @@ depends=(
     mate-polkit
     neovim tree-sitter-cli
     pam-u2f libfido2
+    qt5ct qt6ct # to config dark mode 4 qt apps
     ripgrep
     ripgrep
     rofi
