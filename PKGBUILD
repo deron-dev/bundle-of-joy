@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.175040
+pkgver=2026.12.21.184140
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -33,6 +33,8 @@ depends=(
     tmux
     tree
     ttf-firacode-nerd
+    vscodium
+    zellij
 
 )
 
