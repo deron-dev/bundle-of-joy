@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.184140
+pkgver=2026.12.21.201241
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -17,6 +17,7 @@ depends=(
     curl
     dust
     fd
+    flameshot qt6-imageformats
     flatpak
     fzf
     ghostty
@@ -25,6 +26,7 @@ depends=(
     keepassxc
     libfido2
     libreoffice-fresh
+    mate-polkit
     neovim tree-sitter-cli
     ripgrep
     ripgrep
