@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.201241
+pkgver=2026.12.21.220347
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -14,6 +14,7 @@ install="$pkgname.install"
 
 depends=(
 
+    betterbird-bin
     curl
     dust
     fd
