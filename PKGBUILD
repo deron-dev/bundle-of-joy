@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.173804
+pkgver=2026.12.21.175040
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
