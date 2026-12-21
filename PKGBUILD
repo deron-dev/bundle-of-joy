@@ -25,6 +25,7 @@ depends=(
     rofi
     tealdeer
     tmux
+    tree
 
 )
 
