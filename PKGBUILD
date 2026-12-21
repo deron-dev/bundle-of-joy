@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.220452
+pkgver=2026.12.21.221026
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -25,10 +25,10 @@ depends=(
     git
     jq
     keepassxc
-    libfido2
     libreoffice-fresh
     mate-polkit
     neovim tree-sitter-cli
+    pam-u2f libfido2
     ripgrep
     ripgrep
     rofi
