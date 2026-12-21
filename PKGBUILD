@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.221026
+pkgver=2026.12.21.223156
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -14,7 +14,7 @@ install="$pkgname.install"
 
 depends=(
 
-    betterbird-bin protonmail-bridge
+    betterbird-bin
     curl
     dust
     fd
