@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.21.223836
+pkgver=2026.12.21.230838
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -23,6 +23,7 @@ depends=(
     fzf
     ghostty
     git
+    i3status-rust # for sway bar
     jq
     keepassxc
     libreoffice-fresh
