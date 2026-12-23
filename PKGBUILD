@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.23.160753
+pkgver=2026.12.23.161722
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -38,6 +38,7 @@ depends=(
     rofi
     signal-desktop
     tealdeer
+    thunar gvfs thunar-volman thunar-archive-plugin
     tmux
     tree
     ttf-firacode-nerd
