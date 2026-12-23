@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.23.041518
+pkgver=2026.12.23.160753
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -14,10 +14,12 @@ install="$pkgname.install"
 
 depends=(
 
+    7zip
     betterbird-bin
     curl
     dust
     fd
+    ffmpeg
     flameshot qt6-imageformats
     flatpak
     fzf
