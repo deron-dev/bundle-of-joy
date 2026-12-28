@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.24.064728
+pkgver=2026.12.28.012509
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -34,9 +34,11 @@ depends=(
     pam-u2f libfido2
     paru
     qt5ct qt6ct # to config dark mode 4 qt apps
+    rclone
     ripgrep
     ripgrep
     rofi
+    rsync
     signal-desktop
     tealdeer
     thunar gvfs thunar-volman thunar-archive-plugin
