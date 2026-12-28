@@ -1,6 +1,6 @@
 # Maintainer: Deron Parker <TODO:email>
 pkgname=derons-bundle-of-joy
-pkgver=2026.12.23.161722
+pkgver=2026.12.24.064728
 pkgrel=1
 pkgdesc="A selection of software."
 arch=(any)
@@ -16,6 +16,7 @@ depends=(
 
     7zip
     betterbird-bin
+    blueman
     curl
     dust
     fd
